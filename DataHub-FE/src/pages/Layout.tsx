@@ -4,6 +4,7 @@ import HomePage from "./HomePage";
 import UniversitiesListPage from "./UniversitiesListPage";
 import UniversityDetailsPage from "./UniversityDetailsPage";
 import ComparePage from "./ComparePage";
+import ScrollToTop from "../components/ScrollToTop";
 
 export default function Layout() {
     const location = useLocation();
@@ -60,6 +61,7 @@ export default function Layout() {
             </header>
 
             <main className="min-h-[calc(100vh-80px)]">
+                <ScrollToTop />
                 <Routes>
                     <Route path="/" element={<HomePage />} />
                     <Route path="/universities" element={<UniversitiesListPage />} />

@@ -3,7 +3,6 @@ import { Link } from "react-router-dom";
 export default function HomePage() {
   return (
     <div className="min-h-screen bg-white flex flex-col">
-
       {/* Hero Block */}
       <section className="bg-[#5dc7c5] text-white py-24 px-6">
         <div className="max-w-5xl mx-auto text-center">
@@ -12,8 +11,8 @@ export default function HomePage() {
           </h1>
 
           <p className="text-lg md:text-xl opacity-95 max-w-2xl mx-auto">
-            Наш сервис позволяет быстро находить университеты, изучать их историю, 
-            достижения и ключевые параметры — проходные баллы, стоимость обучения, 
+            Наш сервис позволяет быстро находить университеты, изучать их историю,
+            достижения и ключевые параметры — проходные баллы, стоимость обучения,
             рейтинги и многое другое. Построй своё идеальное сравнение и выбирай лучшее!
           </p>
 
